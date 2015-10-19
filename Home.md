@@ -1,5 +1,7 @@
-Welcome to the ManSPy wiki! The first page.  
-Hi
-[[home]]
-# title
-===title===
+Welcome to the ManSPy wiki!
+
+[[Список используемых сокращений]]
+
+# Сторонние проекты
+
+- База данных [[LinksPlatform | https://github.com/Konard/LinksPlatform ]]
